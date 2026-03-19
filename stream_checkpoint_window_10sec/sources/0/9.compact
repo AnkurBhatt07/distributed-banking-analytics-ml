@@ -1,0 +1,11 @@
+v1
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_0.csv","timestamp":1769858804713,"batchId":0}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_50.csv","timestamp":1769858809717,"batchId":1}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_100.csv","timestamp":1769858814717,"batchId":2}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_150.csv","timestamp":1769858819721,"batchId":3}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_200.csv","timestamp":1769858824721,"batchId":4}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_250.csv","timestamp":1769858829721,"batchId":5}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_300.csv","timestamp":1769858834725,"batchId":6}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_350.csv","timestamp":1769858839725,"batchId":7}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_400.csv","timestamp":1769858844725,"batchId":8}
+{"path":"file:///home/ankur_bhatt/banking_distributed_ml/stream_input/bank_chunk_450.csv","timestamp":1769858849729,"batchId":9}

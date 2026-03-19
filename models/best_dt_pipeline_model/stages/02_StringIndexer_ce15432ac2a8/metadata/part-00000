@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1769883975582,"sparkVersion":"3.2.1","uid":"StringIndexer_ce15432ac2a8","paramMap":{"inputCol":"education","handleInvalid":"keep","outputCol":"education_idx"},"defaultParamMap":{"stringOrderType":"frequencyDesc","handleInvalid":"error","outputCol":"StringIndexer_ce15432ac2a8__output"}}

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1769883976204,"sparkVersion":"3.2.1","uid":"StringIndexer_39ad05c7d890","paramMap":{"outputCol":"contact_idx","inputCol":"contact","handleInvalid":"keep"},"defaultParamMap":{"outputCol":"StringIndexer_39ad05c7d890__output","stringOrderType":"frequencyDesc","handleInvalid":"error"}}

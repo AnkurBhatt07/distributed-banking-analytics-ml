@@ -1,0 +1,1968 @@
+2026-01-31 11:25:39,977 WARN util.Utils: Your hostname, LAPTOP-9R0ILKC9 resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+2026-01-31 11:25:39,978 WARN util.Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+2026-01-31 11:25:40,800 INFO spark.SparkContext: Running Spark version 3.2.1
+2026-01-31 11:25:40,891 WARN util.NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+2026-01-31 11:25:40,974 INFO resource.ResourceUtils: ==============================================================
+2026-01-31 11:25:40,974 INFO resource.ResourceUtils: No custom resources configured for spark.driver.
+2026-01-31 11:25:40,974 INFO resource.ResourceUtils: ==============================================================
+2026-01-31 11:25:40,974 INFO spark.SparkContext: Submitted application: Bank_Streaming_Q1
+2026-01-31 11:25:40,998 INFO resource.ResourceProfile: Default ResourceProfile created, executor resources: Map(cores -> name: cores, amount: 1, script: , vendor: , memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+2026-01-31 11:25:41,006 INFO resource.ResourceProfile: Limiting resource is cpu
+2026-01-31 11:25:41,006 INFO resource.ResourceProfileManager: Added ResourceProfile id: 0
+2026-01-31 11:25:41,064 INFO spark.SecurityManager: Changing view acls to: ankur_bhatt
+2026-01-31 11:25:41,064 INFO spark.SecurityManager: Changing modify acls to: ankur_bhatt
+2026-01-31 11:25:41,064 INFO spark.SecurityManager: Changing view acls groups to: 
+2026-01-31 11:25:41,065 INFO spark.SecurityManager: Changing modify acls groups to: 
+2026-01-31 11:25:41,065 INFO spark.SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users  with view permissions: Set(ankur_bhatt); groups with view permissions: Set(); users  with modify permissions: Set(ankur_bhatt); groups with modify permissions: Set()
+2026-01-31 11:25:41,330 INFO util.Utils: Successfully started service 'sparkDriver' on port 40445.
+2026-01-31 11:25:41,363 INFO spark.SparkEnv: Registering MapOutputTracker
+2026-01-31 11:25:41,394 INFO spark.SparkEnv: Registering BlockManagerMaster
+2026-01-31 11:25:41,413 INFO storage.BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+2026-01-31 11:25:41,413 INFO storage.BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+2026-01-31 11:25:41,416 INFO spark.SparkEnv: Registering BlockManagerMasterHeartbeat
+2026-01-31 11:25:41,443 INFO storage.DiskBlockManager: Created local directory at /tmp/blockmgr-8965d2ee-da7e-41f1-b5c0-6cdb1c0f682a
+2026-01-31 11:25:41,460 INFO memory.MemoryStore: MemoryStore started with capacity 366.3 MiB
+2026-01-31 11:25:41,473 INFO spark.SparkEnv: Registering OutputCommitCoordinator
+2026-01-31 11:25:41,556 INFO util.log: Logging initialized @2518ms to org.sparkproject.jetty.util.log.Slf4jLog
+2026-01-31 11:25:41,635 INFO server.Server: jetty-9.4.43.v20210629; built: 2021-06-30T11:07:22.254Z; git: 526006ecfa3af7f1a27ef3a288e2bef7ea9dd7e8; jvm 1.8.0_472-8u472-ga-1~24.04-b08
+2026-01-31 11:25:41,666 INFO server.Server: Started @2628ms
+2026-01-31 11:25:41,712 INFO server.AbstractConnector: Started ServerConnector@13f8f55b{HTTP/1.1, (http/1.1)}{0.0.0.0:4040}
+2026-01-31 11:25:41,712 INFO util.Utils: Successfully started service 'SparkUI' on port 4040.
+2026-01-31 11:25:41,737 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@245d8355{/jobs,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,739 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@e15a3d0{/jobs/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,740 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@63faaa{/jobs/job,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,745 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@64877b80{/jobs/job/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,745 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@6c4aaf5{/stages,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,746 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@51212237{/stages/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,746 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@157a65cb{/stages/stage,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,748 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@4c27d790{/stages/stage/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,748 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@51347a87{/stages/pool,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,749 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@43651a2{/stages/pool/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,749 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@21fd2001{/storage,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,750 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@1d38ea66{/storage/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,751 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@7a885056{/storage/rdd,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,751 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@2320e677{/storage/rdd/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,752 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@4568f0f5{/environment,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,752 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@127a65c1{/environment/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,753 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@3d4fe76a{/executors,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,753 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@23b9cfad{/executors/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,754 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@4c395dba{/executors/threadDump,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,754 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@246b1a11{/executors/threadDump/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,766 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@5039906f{/static,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,767 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@8a7cb81{/,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,768 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@6c27a21f{/api,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,769 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@48a2fc3d{/jobs/job/kill,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,769 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@767e1f08{/stages/stage/kill,null,AVAILABLE,@Spark}
+2026-01-31 11:25:41,771 INFO ui.SparkUI: Bound SparkUI to 0.0.0.0, and started at http://10.255.255.254:4040
+2026-01-31 11:25:41,946 INFO executor.Executor: Starting executor ID driver on host 10.255.255.254
+2026-01-31 11:25:41,968 INFO util.Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 35603.
+2026-01-31 11:25:41,968 INFO netty.NettyBlockTransferService: Server created on 10.255.255.254:35603
+2026-01-31 11:25:41,969 INFO storage.BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+2026-01-31 11:25:41,976 INFO storage.BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 10.255.255.254, 35603, None)
+2026-01-31 11:25:41,978 INFO storage.BlockManagerMasterEndpoint: Registering block manager 10.255.255.254:35603 with 366.3 MiB RAM, BlockManagerId(driver, 10.255.255.254, 35603, None)
+2026-01-31 11:25:41,980 INFO storage.BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 10.255.255.254, 35603, None)
+2026-01-31 11:25:41,981 INFO storage.BlockManager: Initialized BlockManager: BlockManagerId(driver, 10.255.255.254, 35603, None)
+2026-01-31 11:25:42,129 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@55935770{/metrics/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:42,448 INFO internal.SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+2026-01-31 11:25:42,474 INFO internal.SharedState: Warehouse path is 'file:/home/ankur_bhatt/banking_distributed_ml/spark-warehouse'.
+2026-01-31 11:25:42,488 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@2c08131e{/SQL,null,AVAILABLE,@Spark}
+2026-01-31 11:25:42,488 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@ca1f49c{/SQL/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:42,489 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@43024d0a{/SQL/execution,null,AVAILABLE,@Spark}
+2026-01-31 11:25:42,489 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@25211b7f{/SQL/execution/json,null,AVAILABLE,@Spark}
+2026-01-31 11:25:42,491 INFO handler.ContextHandler: Started o.s.j.s.ServletContextHandler@7f3b3d4a{/static/sql,null,AVAILABLE,@Spark}
+2026-01-31 11:25:45,017 WARN streaming.ResolveWriteToStream: spark.sql.adaptive.enabled is not supported in streaming DataFrames/Datasets and will be disabled.
+-------------------------------------------
+Batch: 0
+-------------------------------------------
++-------------+-------------------+------------------+
+|job          |avg_balance        |avg_duration      |
++-------------+-------------------+------------------+
+|management   |2275.0             |285.7692307692308 |
+|retired      |1704.6666666666667 |371.0             |
+|self-employed|545.5              |245.0             |
+|student      |502.0              |261.0             |
+|blue-collar  |514.625            |224.125           |
+|entrepreneur |-178.33333333333334|128.66666666666666|
+|admin.       |1825.2             |126.4             |
+|technician   |1333.5714285714287 |195.57142857142858|
+|services     |2446.0             |179.83333333333334|
+|housemaid    |543.0              |169.0             |
+|unemployed   |1787.0             |79.0              |
++-------------+-------------------+------------------+
+
+2026-01-31 11:26:51,436 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 5436 milliseconds
+-------------------------------------------
+Batch: 1
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |2378.3333333333335|266.1904761904762 |
+|retired      |854.1428571428571 |290.57142857142856|
+|unknown      |1567.0            |291.0             |
+|self-employed|1082.0            |261.6666666666667 |
+|student      |502.0             |261.0             |
+|blue-collar  |1358.7142857142858|345.04761904761904|
+|entrepreneur |-133.25           |191.5             |
+|admin.       |2983.5            |206.41666666666666|
+|technician   |947.3333333333334 |311.2             |
+|services     |1567.5454545454545|210.0909090909091 |
+|housemaid    |543.0             |169.0             |
+|unemployed   |804.0             |339.6666666666667 |
++-------------+------------------+------------------+
+
+2026-01-31 11:26:53,931 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2494 milliseconds
+-------------------------------------------
+Batch: 2
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1722.6857142857143|272.42857142857144|
+|retired      |1393.7777777777778|248.88888888888889|
+|unknown      |1567.0            |291.0             |
+|self-employed|734.6666666666666 |543.1666666666666 |
+|student      |1107.0            |229.66666666666666|
+|blue-collar  |932.3548387096774 |304.6774193548387 |
+|entrepreneur |-133.25           |191.5             |
+|admin.       |2374.0555555555557|207.94444444444446|
+|technician   |1195.5454545454545|274.3181818181818 |
+|services     |1764.642857142857 |181.78571428571428|
+|housemaid    |271.5             |302.0             |
+|unemployed   |1184.4            |262.6             |
++-------------+------------------+------------------+
+
+2026-01-31 11:26:58,217 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2217 milliseconds
+-------------------------------------------
+Batch: 3
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1780.85           |273.525           |
+|retired      |1262.3333333333333|263.4166666666667 |
+|unknown      |1633.0            |177.0             |
+|self-employed|738.3333333333334 |447.8888888888889 |
+|student      |3134.25           |290.0             |
+|blue-collar  |1024.9444444444443|304.1111111111111 |
+|entrepreneur |1276.6666666666667|218.66666666666666|
+|admin.       |2065.8709677419356|194.80645161290323|
+|technician   |1073.9354838709678|249.41935483870967|
+|services     |1381.2            |168.25            |
+|housemaid    |347.3333333333333 |228.0             |
+|unemployed   |945.5             |234.16666666666666|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 4
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1633.6666666666667|289.875           |
+|retired      |1175.642857142857 |228.42857142857142|
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|1862.9166666666667|419.1666666666667 |
+|student      |3126.6            |256.6             |
+|blue-collar  |954.5111111111111 |314.8666666666667 |
+|entrepreneur |1604.4285714285713|219.14285714285714|
+|admin.       |1933.2121212121212|208.06060606060606|
+|technician   |1198.5833333333333|231.41666666666666|
+|services     |1227.5652173913043|165.34782608695653|
+|housemaid    |2031.0            |188.25            |
+|unemployed   |913.375           |212.0             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 5
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1780.7636363636364|281.03636363636366|
+|retired      |1324.0            |218.8             |
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|1548.0            |380.5625          |
+|student      |2395.0            |244.28571428571428|
+|blue-collar  |1030.3050847457628|326.20338983050846|
+|entrepreneur |1174.7            |418.6             |
+|admin.       |1780.8108108108108|195.0             |
+|technician   |1275.3157894736842|240.87719298245614|
+|services     |1316.7307692307693|163.46153846153845|
+|housemaid    |3258.6666666666665|258.1666666666667 |
+|unemployed   |813.6666666666666 |201.66666666666666|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 6
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1649.2205882352941|277.5735294117647 |
+|retired      |1462.7894736842106|232.0             |
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|2106.2            |334.65            |
+|student      |2395.0            |244.28571428571428|
+|blue-collar  |1052.7101449275362|322.0             |
+|entrepreneur |1196.1538461538462|475.84615384615387|
+|admin.       |1573.9777777777779|196.24444444444444|
+|technician   |1340.4166666666667|246.86666666666667|
+|services     |1276.4074074074074|195.07407407407408|
+|housemaid    |3258.6666666666665|258.1666666666667 |
+|unemployed   |944.0             |285.3076923076923 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 7
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1739.7375         |281.825           |
+|retired      |1838.5            |225.86363636363637|
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|2106.2            |334.65            |
+|student      |2235.222222222222 |288.55555555555554|
+|blue-collar  |1098.9012345679012|309.5925925925926 |
+|entrepreneur |1178.2857142857142|517.9285714285714 |
+|admin.       |1565.5208333333333|195.58333333333334|
+|technician   |1548.3676470588234|240.2941176470588 |
+|services     |1079.6470588235295|201.3235294117647 |
+|housemaid    |2555.5            |263.25            |
+|unemployed   |944.0             |285.3076923076923 |
++-------------+------------------+------------------+
+
+2026-01-31 11:27:22,164 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2164 milliseconds
+-------------------------------------------
+Batch: 8
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1567.021505376344 |301.4623655913978 |
+|retired      |1809.6153846153845|214.26923076923077|
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|1984.695652173913 |314.30434782608694|
+|student      |2235.222222222222 |288.55555555555554|
+|blue-collar  |1106.1847826086957|305.1630434782609 |
+|entrepreneur |1031.125          |471.1875          |
+|admin.       |1507.111111111111 |187.96296296296296|
+|technician   |1557.2337662337663|240.55844155844156|
+|services     |1086.6666666666667|202.94444444444446|
+|housemaid    |2555.5            |263.25            |
+|unemployed   |944.0             |285.3076923076923 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 9
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1583.7570093457944|291.77570093457945|
+|retired      |2031.5555555555557|221.92592592592592|
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|1944.0            |331.4230769230769 |
+|student      |2235.222222222222 |288.55555555555554|
+|blue-collar  |1080.576923076923 |289.50961538461536|
+|entrepreneur |971.3529411764706 |450.5882352941176 |
+|admin.       |1507.0344827586207|191.22413793103448|
+|technician   |1580.6190476190477|265.89285714285717|
+|services     |1039.05           |210.475           |
+|housemaid    |2536.090909090909 |274.09090909090907|
+|unemployed   |903.9285714285714 |289.42857142857144|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 10
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1692.4333333333334|282.40833333333336|
+|retired      |2270.9655172413795|221.55172413793105|
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|1762.8620689655172|315.7241379310345 |
+|student      |1872.5454545454545|277.0             |
+|blue-collar  |1032.1061946902655|296.85840707964604|
+|entrepreneur |954.3333333333334 |438.77777777777777|
+|admin.       |1491.1538461538462|221.96923076923076|
+|technician   |1541.258426966292 |269.96629213483146|
+|services     |966.0444444444445 |203.53333333333333|
+|housemaid    |2536.090909090909 |274.09090909090907|
+|unemployed   |810.2352941176471 |279.47058823529414|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 11
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1646.5669291338584|293.93700787401576|
+|retired      |2105.878787878788 |210.4848484848485 |
+|unknown      |1136.0            |155.33333333333334|
+|self-employed|1579.2            |284.3142857142857 |
+|student      |2508.6153846153848|250.3846153846154 |
+|blue-collar  |995.9583333333334 |297.98333333333335|
+|entrepreneur |922.7             |417.15            |
+|admin.       |1469.7761194029852|228.67164179104478|
+|technician   |1578.019801980198 |261.55445544554453|
+|services     |884.5918367346939 |196.55102040816325|
+|housemaid    |2175.923076923077 |247.76923076923077|
+|unemployed   |724.9473684210526 |414.94736842105266|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 12
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1691.1014492753623|301.9927536231884 |
+|retired      |1948.111111111111 |217.91666666666666|
+|unknown      |852.0             |234.25            |
+|self-employed|1465.0            |313.075           |
+|student      |2508.6153846153848|250.3846153846154 |
+|blue-collar  |1072.323076923077 |291.18461538461537|
+|entrepreneur |819.0416666666666 |373.5833333333333 |
+|admin.       |1437.5428571428572|226.4             |
+|technician   |1664.5945945945946|254.3153153153153 |
+|services     |907.8039215686274 |198.58823529411765|
+|housemaid    |2175.923076923077 |247.76923076923077|
+|unemployed   |768.4             |404.05            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 13
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1709.5714285714287|300.4761904761905 |
+|retired      |1740.7380952380952|210.07142857142858|
+|unknown      |852.0             |234.25            |
+|self-employed|1600.2790697674418|299.7674418604651 |
+|student      |2412.3571428571427|241.0             |
+|blue-collar  |1116.1544117647059|288.6470588235294 |
+|entrepreneur |719.7586206896551 |357.44827586206895|
+|admin.       |1419.7464788732395|225.80281690140845|
+|technician   |1582.0325203252032|252.98373983739836|
+|services     |899.8545454545455 |202.54545454545453|
+|housemaid    |3710.4            |241.93333333333334|
+|unemployed   |792.8095238095239 |386.95238095238096|
++-------------+------------------+------------------+
+
+2026-01-31 11:27:52,296 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2296 milliseconds
+-------------------------------------------
+Batch: 14
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1839.2264150943397|298.61006289308176|
+|retired      |1919.3777777777777|242.57777777777778|
+|unknown      |852.0             |234.25            |
+|self-employed|1584.7111111111112|304.8222222222222 |
+|student      |2405.75           |230.5625          |
+|blue-collar  |1076.6827586206896|278.7103448275862 |
+|entrepreneur |784.7096774193549 |355.0967741935484 |
+|admin.       |1369.6081081081081|223.43243243243242|
+|technician   |1512.1954887218046|252.57142857142858|
+|services     |861.35            |198.66666666666666|
+|housemaid    |4143.941176470588 |228.52941176470588|
+|unemployed   |792.8095238095239 |386.95238095238096|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 15
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1787.6878612716764|289.4104046242775 |
+|retired      |1919.3777777777777|242.57777777777778|
+|unknown      |713.4             |190.4             |
+|self-employed|1584.7111111111112|304.8222222222222 |
+|student      |2095.8947368421054|235.05263157894737|
+|blue-collar  |1055.1949685534591|274.7169811320755 |
+|entrepreneur |767.46875         |357.9375          |
+|admin.       |1328.4197530864199|221.69135802469137|
+|technician   |1469.6906474820144|252.16546762589928|
+|services     |848.968253968254  |206.61904761904762|
+|housemaid    |4143.941176470588 |228.52941176470588|
+|unemployed   |756.8636363636364 |375.3636363636364 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 16
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1717.9239130434783|293.8369565217391 |
+|retired      |1841.1702127659576|245.51063829787233|
+|unknown      |713.4             |190.4             |
+|self-employed|1847.4130434782608|301.19565217391306|
+|student      |2095.8947368421054|235.05263157894737|
+|blue-collar  |1061.3532934131736|274.80838323353294|
+|entrepreneur |921.0             |344.7647058823529 |
+|admin.       |1335.0361445783133|218.49397590361446|
+|technician   |1407.887417218543 |249.35761589403972|
+|services     |889.9142857142857 |209.52857142857144|
+|housemaid    |3584.65           |248.5             |
+|unemployed   |774.625           |355.4166666666667 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 17
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1892.1224489795918|288.1173469387755 |
+|retired      |1879.2916666666667|241.79166666666666|
+|unknown      |713.4             |190.4             |
+|self-employed|1784.8541666666667|294.0833333333333 |
+|student      |2255.65           |232.9             |
+|blue-collar  |1081.6871508379888|272.24581005586595|
+|entrepreneur |864.081081081081  |322.6216216216216 |
+|admin.       |1434.7209302325582|232.25581395348837|
+|technician   |1308.3272727272727|247.93939393939394|
+|services     |889.9142857142857 |209.52857142857144|
+|housemaid    |4488.727272727273 |264.0             |
+|unemployed   |774.625           |355.4166666666667 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 18
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1880.0673076923076|286.4182692307692 |
+|retired      |1954.7            |236.64            |
+|unknown      |713.4             |190.4             |
+|self-employed|1774.1224489795918|291.83673469387753|
+|student      |2255.65           |232.9             |
+|blue-collar  |1122.7668393782383|271.2020725388601 |
+|entrepreneur |862.1025641025641 |337.87179487179486|
+|admin.       |1436.098901098901 |227.26373626373626|
+|technician   |1295.2742857142857|246.45714285714286|
+|services     |915.9589041095891 |206.93150684931507|
+|housemaid    |4613.260869565217 |275.82608695652175|
+|unemployed   |774.625           |355.4166666666667 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 19
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1818.3031674208146|288.3529411764706 |
+|retired      |2000.1538461538462|240.03846153846155|
+|unknown      |713.4             |190.4             |
+|self-employed|1699.8490566037735|282.79245283018867|
+|student      |2162.095238095238 |230.0             |
+|blue-collar  |1187.6456310679612|270.3932038834951 |
+|entrepreneur |847.1             |338.7             |
+|admin.       |1460.2395833333333|228.21875         |
+|technician   |1301.9226519337017|245.6022099447514 |
+|services     |938.6052631578947 |212.28947368421052|
+|housemaid    |4421.041666666667 |267.5             |
+|unemployed   |874.68            |345.44            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 20
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1839.030172413793 |282.0818965517241 |
+|retired      |2289.862068965517 |236.86206896551724|
+|unknown      |713.4             |190.4             |
+|self-employed|1699.8490566037735|282.79245283018867|
+|student      |2449.909090909091 |226.72727272727272|
+|blue-collar  |1174.6511627906978|274.7953488372093 |
+|entrepreneur |819.9285714285714 |336.26190476190476|
+|admin.       |1466.688679245283 |222.79245283018867|
+|technician   |1282.6914893617022|248.24468085106383|
+|services     |932.6025641025641 |214.98717948717947|
+|housemaid    |4253.44           |259.84            |
+|unemployed   |847.8846153846154 |337.0             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 21
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1844.6182572614107|277.21991701244815|
+|retired      |2264.7457627118642|237.4915254237288 |
+|unknown      |962.1666666666666 |176.0             |
+|self-employed|1706.6909090909091|282.9818181818182 |
+|student      |2449.909090909091 |226.72727272727272|
+|blue-collar  |1131.8533333333332|275.29333333333335|
+|entrepreneur |891.6511627906976 |334.25581395348837|
+|admin.       |1421.5855855855855|218.40540540540542|
+|technician   |1268.4242424242425|247.16161616161617|
+|services     |889.5783132530121 |211.84337349397592|
+|housemaid    |3891.4137931034484|270.6551724137931 |
+|unemployed   |803.5357142857143 |340.92857142857144|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 22
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1851.5330739299611|270.2568093385214 |
+|retired      |2225.7619047619046|252.73015873015873|
+|unknown      |962.1666666666666 |176.0             |
+|self-employed|1676.2142857142858|279.6607142857143 |
+|student      |2449.909090909091 |226.72727272727272|
+|blue-collar  |1130.7393162393162|268.61538461538464|
+|entrepreneur |972.7608695652174 |330.60869565217394|
+|admin.       |1466.575221238938 |218.30973451327435|
+|technician   |1251.1571428571428|244.40952380952382|
+|services     |887.5764705882353 |209.94117647058823|
+|housemaid    |3778.4            |263.6             |
+|unemployed   |803.5357142857143 |340.92857142857144|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 23
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1826.100371747212 |268.26765799256503|
+|retired      |2190.984375       |258.4375          |
+|unknown      |962.1666666666666 |176.0             |
+|self-employed|1691.5333333333333|275.95            |
+|student      |2449.909090909091 |226.72727272727272|
+|blue-collar  |1125.591836734694 |269.0408163265306 |
+|entrepreneur |962.1702127659574 |343.48936170212767|
+|admin.       |1420.579831932773 |225.78151260504202|
+|technician   |1269.5545454545454|248.47727272727272|
+|services     |881.6781609195402 |209.632183908046  |
+|housemaid    |3673.1935483870966|293.0967741935484 |
+|unemployed   |815.5666666666667 |338.7             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 24
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1874.9314079422384|266.53068592057764|
+|retired      |2190.529411764706 |255.0735294117647 |
+|unknown      |1183.0            |155.71428571428572|
+|self-employed|1702.3333333333333|267.25396825396825|
+|student      |2367.2608695652175|223.56521739130434|
+|blue-collar  |1100.2734375      |268.93359375      |
+|entrepreneur |1006.58           |335.32            |
+|admin.       |1447.3984375      |222.3125          |
+|technician   |1267.6726457399104|248.50224215246638|
+|services     |825.1382978723404 |207.90425531914894|
+|housemaid    |3673.1935483870966|293.0967741935484 |
+|unemployed   |815.5666666666667 |338.7             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 25
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1866.5964912280701|267.719298245614  |
+|retired      |2190.529411764706 |255.0735294117647 |
+|unknown      |1147.0            |178.125           |
+|self-employed|1702.3333333333333|267.25396825396825|
+|student      |2315.125          |221.33333333333334|
+|blue-collar  |1075.5539033457248|270.5353159851301 |
+|entrepreneur |946.5636363636364 |339.27272727272725|
+|admin.       |1427.3880597014925|218.38059701492537|
+|technician   |1256.104347826087 |247.1304347826087 |
+|services     |803.7575757575758 |210.2929292929293 |
+|housemaid    |3673.1935483870966|293.0967741935484 |
+|unemployed   |959.5             |325.61764705882354|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 26
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1815.2976588628762|271.7993311036789 |
+|retired      |2303.239436619718 |281.6901408450704 |
+|unknown      |1147.0            |178.125           |
+|self-employed|1638.5454545454545|261.72727272727275|
+|student      |2222.52           |217.08            |
+|blue-collar  |1064.9605734767026|270.60573476702507|
+|entrepreneur |963.4561403508771 |334.3157894736842 |
+|admin.       |1409.6739130434783|220.53623188405797|
+|technician   |1232.084745762712 |250.11016949152543|
+|services     |857.2830188679245 |205.68867924528303|
+|housemaid    |3673.1935483870966|293.0967741935484 |
+|unemployed   |959.5             |325.61764705882354|
++-------------+------------------+------------------+
+
+2026-01-31 11:28:58,272 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2272 milliseconds
+-------------------------------------------
+Batch: 27
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1795.9641693811075|270.93485342019545|
+|retired      |2304.849315068493 |278.24657534246575|
+|unknown      |1147.0            |178.125           |
+|self-employed|1623.6666666666667|254.63768115942028|
+|student      |2176.3076923076924|211.76923076923077|
+|blue-collar  |1036.2931034482758|269.61034482758623|
+|entrepreneur |963.4561403508771 |334.3157894736842 |
+|admin.       |1386.763888888889 |220.97222222222223|
+|technician   |1246.8306451612902|250.89112903225808|
+|services     |872.5803571428571 |208.19642857142858|
+|housemaid    |3558.40625        |294.5625          |
+|unemployed   |959.5             |325.61764705882354|
++-------------+------------------+------------------+
+
+2026-01-31 11:29:02,092 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2092 milliseconds
+-------------------------------------------
+Batch: 28
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1773.7156549520766|273.7444089456869 |
+|retired      |2251.05           |290.4875          |
+|unknown      |984.2             |225.5             |
+|self-employed|1588.7887323943662|259.9718309859155 |
+|student      |2095.703703703704 |207.66666666666666|
+|blue-collar  |1066.9309210526317|269.9144736842105 |
+|entrepreneur |932.9830508474577 |333.6779661016949 |
+|admin.       |1387.2266666666667|225.41333333333333|
+|technician   |1239.0275590551182|254.5748031496063 |
+|services     |879.5964912280701 |214.71052631578948|
+|housemaid    |3488.090909090909 |332.8484848484849 |
+|unemployed   |1189.7714285714285|343.51428571428573|
++-------------+------------------+------------------+
+
+2026-01-31 11:29:08,094 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2094 milliseconds
+-------------------------------------------
+Batch: 29
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1762.91875        |271.959375        |
+|retired      |2225.6913580246915|290.0617283950617 |
+|unknown      |1582.5            |217.25            |
+|self-employed|1678.8219178082193|260.63013698630135|
+|student      |2095.703703703704 |207.66666666666666|
+|blue-collar  |1063.5608974358975|270.0544871794872 |
+|entrepreneur |908.2622950819672 |327.3606557377049 |
+|admin.       |1349.1806451612904|221.53548387096774|
+|technician   |1336.4721189591078|255.62453531598513|
+|services     |879.8264462809917 |221.30578512396696|
+|housemaid    |3488.090909090909 |332.8484848484849 |
+|unemployed   |1266.3055555555557|341.05555555555554|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 30
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1744.1656441717791|274.06134969325154|
+|retired      |2197.170731707317 |294.0121951219512 |
+|unknown      |1461.7692307692307|205.84615384615384|
+|self-employed|1624.4473684210527|252.80263157894737|
+|student      |2022.5357142857142|202.71428571428572|
+|blue-collar  |1056.1149068322982|270.5745341614907 |
+|entrepreneur |891.2923076923076 |313.6461538461538 |
+|admin.       |1330.7730061349694|232.75460122699386|
+|technician   |1320.7338129496402|255.61510791366908|
+|services     |984.792           |222.36            |
+|housemaid    |3386.0588235294117|328.0882352941176 |
+|unemployed   |1219.8947368421052|331.5263157894737 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 31
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1737.6498516320476|275.21364985163206|
+|retired      |2204.614457831325 |291.9759036144578 |
+|unknown      |1370.2857142857142|194.07142857142858|
+|self-employed|1641.1025641025642|263.6923076923077 |
+|student      |1939.7666666666667|216.5             |
+|blue-collar  |1083.5875370919882|270.0949554896142 |
+|entrepreneur |896.5882352941177 |310.6764705882353 |
+|admin.       |1328.754491017964 |230.02994011976048|
+|technician   |1303.840425531915 |255.36879432624113|
+|services     |1010.7692307692307|220.0             |
+|housemaid    |3386.0588235294117|328.0882352941176 |
+|unemployed   |1186.725          |319.625           |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 32
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1731.916905444126 |275.730659025788  |
+|retired      |2212.0235294117647|287.81176470588235|
+|unknown      |1370.2857142857142|194.07142857142858|
+|self-employed|1596.3703703703704|266.9382716049383 |
+|student      |1939.7666666666667|216.5             |
+|blue-collar  |1096.9178470254958|267.8611898016997 |
+|entrepreneur |881.3857142857142 |306.98571428571427|
+|admin.       |1322.3235294117646|228.1764705882353 |
+|technician   |1338.4756944444443|256.90972222222223|
+|services     |1000.6119402985074|218.11194029850745|
+|housemaid    |3386.0588235294117|328.0882352941176 |
+|unemployed   |1166.0            |307.6190476190476 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 33
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1733.426966292135 |275.2247191011236 |
+|retired      |2212.0235294117647|287.81176470588235|
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1564.433734939759 |263.26506024096386|
+|student      |1939.7666666666667|216.5             |
+|blue-collar  |1074.008152173913 |266.6983695652174 |
+|entrepreneur |881.3857142857142 |306.98571428571427|
+|admin.       |1281.691011235955 |228.24719101123594|
+|technician   |1317.9493243243244|256.0033783783784 |
+|services     |986.4748201438849 |222.41007194244605|
+|housemaid    |3281.3714285714286|322.8             |
+|unemployed   |1152.0            |303.73333333333335|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 34
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1739.7771739130435|277.6902173913044 |
+|retired      |2099.6111111111113|280.34444444444443|
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1529.4705882352941|260.2             |
+|student      |1865.25           |218.59375         |
+|blue-collar  |1058.7936507936508|268.64814814814815|
+|entrepreneur |881.3857142857142 |306.98571428571427|
+|admin.       |1268.6486486486488|228.1891891891892 |
+|technician   |1308.8741721854306|252.91390728476821|
+|services     |985.1071428571429 |221.54285714285714|
+|housemaid    |3137.3513513513512|316.86486486486484|
+|unemployed   |1120.6875         |294.5416666666667 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 35
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1804.9713541666667|275.1640625       |
+|retired      |2099.6111111111113|280.34444444444443|
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1493.8505747126437|258.9425287356322 |
+|student      |1865.25           |218.59375         |
+|blue-collar  |1047.4300518134714|267.16062176165804|
+|entrepreneur |881.3857142857142 |306.98571428571427|
+|admin.       |1267.7135416666667|225.015625        |
+|technician   |1325.7596153846155|255.07371794871796|
+|services     |966.6551724137931 |220.79310344827587|
+|housemaid    |3139.842105263158 |322.7631578947368 |
+|unemployed   |1190.9795918367347|296.0612244897959 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 36
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1819.853164556962 |273.9113924050633 |
+|retired      |2304.108695652174 |277.75            |
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1477.9545454545455|270.875           |
+|student      |1865.25           |218.59375         |
+|blue-collar  |1049.0127226463105|266.57251908396944|
+|entrepreneur |839.9054054054054 |299.0405405405405 |
+|admin.       |1267.9593908629442|223.60406091370558|
+|technician   |1301.2329192546583|254.61180124223603|
+|services     |983.7077922077922 |218.6103896103896 |
+|housemaid    |3604.051282051282 |318.7435897435897 |
+|unemployed   |1190.9795918367347|296.0612244897959 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 37
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1888.6009732360096|276.3917274939173 |
+|retired      |2295.494623655914 |276.5376344086022 |
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1477.9545454545455|270.875           |
+|student      |2135.6363636363635|215.06060606060606|
+|blue-collar  |1043.7475247524753|266.1509900990099 |
+|entrepreneur |839.9054054054054 |299.0405405405405 |
+|admin.       |1255.015          |230.89            |
+|technician   |1272.039039039039 |257.1081081081081 |
+|services     |992.9565217391304 |220.88198757763976|
+|housemaid    |3604.051282051282 |318.7435897435897 |
+|unemployed   |1190.9795918367347|296.0612244897959 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 38
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1890.9856115107914|276.8177458033573 |
+|retired      |2290.6632653061224|281.2244897959184 |
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1462.247191011236 |272.17977528089887|
+|student      |1952.5            |224.02631578947367|
+|blue-collar  |1046.6043689320388|268.95388349514565|
+|entrepreneur |890.3896103896104 |295.6363636363636 |
+|admin.       |1248.6059113300494|229.61576354679804|
+|technician   |1252.4502923976609|255.80994152046785|
+|services     |969.0969696969697 |231.38787878787878|
+|housemaid    |3603.731707317073 |324.3170731707317 |
+|unemployed   |1178.5094339622642|297.54716981132077|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 39
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1867.6526806526806|276.4801864801865 |
+|retired      |2251.28           |282.64            |
+|unknown      |1298.9333333333334|188.13333333333333|
+|self-employed|1455.2555555555555|270.0111111111111 |
+|student      |1906.1538461538462|220.97435897435898|
+|blue-collar  |1039.7159624413146|269.6220657276995 |
+|entrepreneur |886.5316455696203 |304.0632911392405 |
+|admin.       |1251.9194312796208|229.56398104265404|
+|technician   |1253.0576368876082|256.7031700288184 |
+|services     |973.8214285714286 |230.76785714285714|
+|housemaid    |3603.731707317073 |324.3170731707317 |
+|unemployed   |1138.509090909091 |296.7090909090909 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 40
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1881.570786516854 |274.00224719101124|
+|retired      |2248.6372549019607|281.47058823529414|
+|unknown      |1338.8125         |200.4375          |
+|self-employed|1441.6373626373627|268.6263736263736 |
+|student      |1906.1538461538462|220.97435897435898|
+|blue-collar  |1035.584090909091 |270.7704545454545 |
+|entrepreneur |878.5125          |301.8375          |
+|admin.       |1239.6232558139534|228.49302325581397|
+|technician   |1275.7380281690141|256.33521126760564|
+|services     |979.3195266272189 |230.03550295857988|
+|housemaid    |3603.731707317073 |324.3170731707317 |
+|unemployed   |1102.8070175438597|299.1929824561403 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 41
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1889.562363238512 |274.27789934354485|
+|retired      |2246.8867924528304|283.8018867924528 |
+|unknown      |1276.8823529411766|198.41176470588235|
+|self-employed|1437.7717391304348|270.1630434782609 |
+|student      |1897.65           |219.55            |
+|blue-collar  |1019.7566371681415|270.07300884955754|
+|entrepreneur |878.5125          |301.8375          |
+|admin.       |1228.1788990825687|228.59174311926606|
+|technician   |1257.9450549450548|257.47802197802196|
+|services     |976.7586206896551 |229.35632183908046|
+|housemaid    |3518.4523809523807|322.26190476190476|
+|unemployed   |1083.7931034482758|294.7068965517241 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 42
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1882.74678111588  |272.99785407725324|
+|retired      |2209.212962962963 |281.5740740740741 |
+|unknown      |1276.8823529411766|198.41176470588235|
+|self-employed|1517.776595744681 |268.27659574468083|
+|student      |1863.7560975609756|214.4878048780488 |
+|blue-collar  |1013.2407809110629|268.8351409978308 |
+|entrepreneur |927.0238095238095 |301.9404761904762 |
+|admin.       |1209.0493273542602|233.39910313901345|
+|technician   |1263.0403225806451|257.0430107526882 |
+|services     |981.7613636363636 |227.48863636363637|
+|housemaid    |3292.4893617021276|328.9574468085106 |
+|unemployed   |1047.622950819672 |296.9016393442623 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 43
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1920.536842105263 |271.21473684210525|
+|retired      |2193.743119266055 |279.4403669724771 |
+|unknown      |1276.8823529411766|198.41176470588235|
+|self-employed|1509.2947368421053|268.88421052631577|
+|student      |1835.357142857143 |217.28571428571428|
+|blue-collar  |997.3114406779661 |266.8368644067797 |
+|entrepreneur |900.9425287356322 |308.11494252873564|
+|admin.       |1186.6375545851529|230.66375545851528|
+|technician   |1249.1653543307086|255.32808398950132|
+|services     |969.8432432432433 |234.7891891891892 |
+|housemaid    |3292.4893617021276|328.9574468085106 |
+|unemployed   |1047.622950819672 |296.9016393442623 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 44
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1918.5206611570247|273.46487603305786|
+|retired      |2173.8            |279.1454545454545 |
+|unknown      |1276.8823529411766|198.41176470588235|
+|self-employed|1474.878787878788 |276.9191919191919 |
+|student      |1811.7906976744187|216.51162790697674|
+|blue-collar  |985.5511482254698 |266.455114822547  |
+|entrepreneur |930.4269662921348 |304.314606741573  |
+|admin.       |1181.8093220338983|230.2584745762712 |
+|technician   |1267.9437340153452|257.079283887468  |
+|services     |974.2760416666666 |236.9375          |
+|housemaid    |3226.9166666666665|324.7708333333333 |
+|unemployed   |1043.3064516129032|294.5             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 45
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1881.2076612903227|273.2883064516129 |
+|retired      |2146.5263157894738|278.9736842105263 |
+|unknown      |1276.8823529411766|198.41176470588235|
+|self-employed|1624.43           |276.12            |
+|student      |1786.090909090909 |211.72727272727272|
+|blue-collar  |988.7577002053388 |266.3162217659138 |
+|entrepreneur |921.3118279569892 |298.1290322580645 |
+|admin.       |1166.9748953974895|234.15899581589957|
+|technician   |1252.925187032419 |256.3690773067332 |
+|services     |987.4081632653061 |239.19897959183675|
+|housemaid    |3200.326530612245 |321.61224489795916|
+|unemployed   |1025.984375       |304.09375         |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 46
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1861.83984375     |271.138671875     |
+|retired      |2184.991304347826 |277.4695652173913 |
+|unknown      |1276.8823529411766|198.41176470588235|
+|self-employed|1608.5098039215686|272.84313725490193|
+|student      |1786.090909090909 |211.72727272727272|
+|blue-collar  |982.6801619433198 |266.8987854251012 |
+|entrepreneur |1054.6631578947367|298.5157894736842 |
+|admin.       |1188.658536585366 |231.0691056910569 |
+|technician   |1240.2923832923832|254.61179361179362|
+|services     |959.1477832512315 |243.00492610837438|
+|housemaid    |3143.72           |317.36            |
+|unemployed   |1019.3692307692307|307.26153846153846|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 47
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1833.4569789674952|269.4168260038241 |
+|retired      |2151.5299145299145|276.05982905982904|
+|unknown      |1333.842105263158 |193.78947368421052|
+|self-employed|1608.5098039215686|272.84313725490193|
+|student      |1708.5217391304348|226.52173913043478|
+|blue-collar  |976.6302186878728 |265.39363817097416|
+|entrepreneur |1023.3061224489796|294.59183673469386|
+|admin.       |1177.710843373494 |230.56626506024097|
+|technician   |1293.0387409200969|255.62469733656175|
+|services     |961.8028169014085 |245.34272300469485|
+|housemaid    |3143.72           |317.36            |
+|unemployed   |1016.2835820895523|321.23880597014926|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 48
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1824.4250936329588|269.48501872659176|
+|retired      |2140.0423728813557|277.33898305084745|
+|unknown      |1333.842105263158 |193.78947368421052|
+|self-employed|1631.4423076923076|273.33653846153845|
+|student      |1641.6666666666667|222.125           |
+|blue-collar  |978.6666666666666 |265.4313725490196 |
+|entrepreneur |1015.3            |295.86            |
+|admin.       |1169.6166007905138|233.5691699604743 |
+|technician   |1267.5623529411764|253.39529411764707|
+|services     |960.5852534562212 |248.29032258064515|
+|housemaid    |2979.4716981132074|317.92452830188677|
+|unemployed   |1040.2898550724638|322.07246376811594|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 49
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1815.9870848708488|270.6291512915129 |
+|retired      |2125.528925619835 |278.297520661157  |
+|unknown      |1216.8181818181818|240.45454545454547|
+|self-employed|1657.0467289719627|275.5607476635514 |
+|student      |1658.938775510204 |226.75510204081633|
+|blue-collar  |983.6337209302326 |266.6220930232558 |
+|entrepreneur |1015.3            |295.86            |
+|admin.       |1175.381679389313 |232.9618320610687 |
+|technician   |1261.5138248847927|254.21428571428572|
+|services     |1003.6863636363636|248.47272727272727|
+|housemaid    |2881.4            |311.5272727272727 |
+|unemployed   |1101.1944444444443|319.77777777777777|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 50
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1805.9263913824057|267.7414721723519 |
+|retired      |2159.696          |272.744           |
+|unknown      |1216.8181818181818|240.45454545454547|
+|self-employed|1641.8333333333333|274.3240740740741 |
+|student      |1723.0961538461538|221.05769230769232|
+|blue-collar  |986.5247148288973 |264.06844106463876|
+|entrepreneur |1005.5346534653465|293.44554455445547|
+|admin.       |1152.621722846442 |232.71535580524343|
+|technician   |1252.0091324200914|253.80593607305937|
+|services     |998.7252252252252 |246.8963963963964 |
+|housemaid    |2782.561403508772 |315.859649122807  |
+|unemployed   |1155.9733333333334|313.04            |
++-------------+------------------+------------------+
+
+2026-01-31 11:30:58,083 WARN streaming.ProcessingTimeExecutor: Current batch is falling behind. The trigger interval is 2000 milliseconds, but spent 2082 milliseconds
+-------------------------------------------
+Batch: 51
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1789.5026362038664|268.0632688927944 |
+|retired      |2154.9212598425197|271.503937007874  |
+|unknown      |1216.8181818181818|240.45454545454547|
+|self-employed|1641.8333333333333|274.3240740740741 |
+|student      |1716.754716981132 |219.16981132075472|
+|blue-collar  |983.7416356877324 |262.6115241635688 |
+|entrepreneur |1008.156862745098 |292.5             |
+|admin.       |1161.194139194139 |232.3992673992674 |
+|technician   |1240.3199105145413|251.6778523489933 |
+|services     |976.109649122807  |243.33333333333334|
+|housemaid    |2782.561403508772 |315.859649122807  |
+|unemployed   |1145.7236842105262|311.0             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 52
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1766.4629948364889|269.44406196213424|
+|retired      |2090.969465648855 |273.2290076335878 |
+|unknown      |1216.8181818181818|240.45454545454547|
+|self-employed|1617.4272727272728|272.8454545454546 |
+|student      |1716.754716981132 |219.16981132075472|
+|blue-collar  |983.2341197822142 |263.41016333938296|
+|entrepreneur |1263.6380952380953|288.67619047619047|
+|admin.       |1162.8736462093864|231.25992779783394|
+|technician   |1245.4004424778761|250.4269911504425 |
+|services     |988.2112068965517 |244.9698275862069 |
+|housemaid    |2736.4655172413795|322.4655172413793 |
+|unemployed   |1149.5            |321.78205128205127|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 53
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1770.2878787878788|272.3821548821549 |
+|retired      |2060.373134328358 |270.8731343283582 |
+|unknown      |1216.8181818181818|240.45454545454547|
+|self-employed|1607.900900900901 |270.9099099099099 |
+|student      |1754.0925925925926|218.77777777777777|
+|blue-collar  |971.6964285714286 |266.17857142857144|
+|entrepreneur |1254.8411214953271|286.6261682242991 |
+|admin.       |1141.280701754386 |230.83157894736843|
+|technician   |1251.438596491228 |250.01973684210526|
+|services     |1005.7563025210084|250.3781512605042 |
+|housemaid    |2648.7833333333333|318.51666666666665|
+|unemployed   |1135.0759493670887|324.0506329113924 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 54
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1760.6495016611295|272.3820598006645 |
+|retired      |2051.703703703704 |272.8             |
+|unknown      |1191.8333333333333|240.5             |
+|self-employed|1582.5309734513273|266.83185840707966|
+|student      |1724.6909090909091|218.4             |
+|blue-collar  |974.7521968365554 |268.9384885764499 |
+|entrepreneur |1247.4722222222222|285.72222222222223|
+|admin.       |1135.9055944055945|231.5734265734266 |
+|technician   |1255.114406779661 |250.84957627118644|
+|services     |1018.6652892561983|249.65289256198346|
+|housemaid    |2568.095238095238 |312.6507936507937 |
+|unemployed   |1112.7407407407406|325.358024691358  |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 55
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1773.1141924959218|272.8825448613377 |
+|retired      |2052.231884057971 |273.67391304347825|
+|unknown      |1191.8333333333333|240.5             |
+|self-employed|1564.7565217391304|267.38260869565215|
+|student      |1699.2857142857142|218.16071428571428|
+|blue-collar  |1003.2903780068729|269.27319587628864|
+|entrepreneur |1236.0825688073394|285.35779816513764|
+|admin.       |1126.9172413793103|230.72413793103448|
+|technician   |1254.4458333333334|250.41458333333333|
+|services     |1029.1975806451612|248.55645161290323|
+|housemaid    |2568.095238095238 |312.6507936507937 |
+|unemployed   |1106.6097560975609|324.390243902439  |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 56
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1769.6876006441223|272.7938808373591 |
+|retired      |2012.8156028368794|271.0921985815603 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1573.034188034188 |266.6837606837607 |
+|student      |1699.2857142857142|218.16071428571428|
+|blue-collar  |1005.9406779661017|270.3627118644068 |
+|entrepreneur |1218.392857142857 |289.0267857142857 |
+|admin.       |1125.5589225589226|230.93265993265993|
+|technician   |1261.9655172413793|249.99594320486815|
+|services     |1020.394422310757 |255.24302788844622|
+|housemaid    |2513.107692307692 |306.6307692307692 |
+|unemployed   |1106.6097560975609|324.390243902439  |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 57
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1764.0379146919431|273.3175355450237 |
+|retired      |1984.0902777777778|269.0763888888889 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1569.4322033898304|265.3050847457627 |
+|student      |1699.2857142857142|218.16071428571428|
+|blue-collar  |1011.1555183946489|269.27759197324417|
+|entrepreneur |1221.5398230088495|287.94690265486724|
+|admin.       |1108.2185430463576|230.82450331125827|
+|technician   |1267.9880239520958|255.36127744510978|
+|services     |1053.853281853282 |251.0810810810811 |
+|housemaid    |2588.4776119402986|316.2835820895522 |
+|unemployed   |1081.5714285714287|328.4404761904762 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 58
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1764.293934681182 |274.5738724727838 |
+|retired      |1950.891156462585 |267.34013605442175|
+|unknown      |1169.52           |238.28            |
+|self-employed|1569.7142857142858|265.4201680672269 |
+|student      |1671.9310344827586|228.58620689655172|
+|blue-collar  |1002.703947368421 |268.0131578947368 |
+|entrepreneur |1221.5398230088495|287.94690265486724|
+|admin.       |1126.517799352751 |228.50161812297733|
+|technician   |1287.092156862745 |254.20980392156864|
+|services     |1041.8716981132075|249.22641509433961|
+|housemaid    |2550.4117647058824|313.8970588235294 |
+|unemployed   |1077.2823529411764|325.90588235294115|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 59
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1758.8899082568807|273.46024464831805|
+|retired      |2025.7266666666667|272.5133333333333 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1562.85           |265.34166666666664|
+|student      |1655.3050847457628|230.4406779661017 |
+|blue-collar  |1007.8287560581583|268.49111470113087|
+|entrepreneur |1580.957264957265 |284.2307692307692 |
+|admin.       |1120.7667731629392|233.10862619808307|
+|technician   |1297.8381502890174|254.8111753371869 |
+|services     |1028.1263940520446|250.3271375464684 |
+|housemaid    |2533.8285714285716|309.92857142857144|
+|unemployed   |1077.2823529411764|325.90588235294115|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 60
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1761.4623493975903|273.3072289156627 |
+|retired      |2053.8289473684213|276.17105263157896|
+|unknown      |1169.52           |238.28            |
+|self-employed|1554.6803278688524|266.5081967213115 |
+|student      |1651.6            |235.26666666666668|
+|blue-collar  |1003.2225755166932|268.3529411764706 |
+|entrepreneur |1567.6186440677966|282.39830508474574|
+|admin.       |1121.4137931034484|231.42006269592477|
+|technician   |1286.9204545454545|254.20075757575756|
+|services     |1119.1304347826087|248.7608695652174 |
+|housemaid    |2504.3802816901407|305.943661971831  |
+|unemployed   |1120.6744186046512|324.7093023255814 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 61
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1754.8464977645306|271.8524590163934 |
+|retired      |2045.1548387096775|276.0967741935484 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1530.3387096774193|264.38709677419354|
+|student      |1651.6            |235.26666666666668|
+|blue-collar  |1010.1105919003115|270.92367601246104|
+|entrepreneur |1523.467213114754 |290.8688524590164 |
+|admin.       |1117.909375       |230.98125         |
+|technician   |1280.4330855018588|252.5185873605948 |
+|services     |1102.5618374558303|248.27208480565372|
+|housemaid    |2503.109589041096 |302.5753424657534 |
+|unemployed   |1117.2068965517242|323.7816091954023 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 62
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1739.761413843888 |270.7290132547864 |
+|retired      |2019.740506329114 |273.1518987341772 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1558.96875        |259.28125         |
+|student      |1651.6            |235.26666666666668|
+|blue-collar  |1012.743119266055 |269.69571865443424|
+|entrepreneur |1523.467213114754 |290.8688524590164 |
+|admin.       |1113.2423312883436|233.64417177914112|
+|technician   |1274.1746323529412|250.80698529411765|
+|services     |1086.7448275862068|250.48620689655172|
+|housemaid    |2444.5866666666666|301.05333333333334|
+|unemployed   |1092.0            |318.97752808988764|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 63
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1752.1162790697674|269.5537790697674 |
+|retired      |1997.99375        |273.58125         |
+|unknown      |1169.52           |238.28            |
+|self-employed|1547.9457364341085|259.1782945736434 |
+|student      |1624.9344262295083|232.13114754098362|
+|blue-collar  |1017.8102409638554|271.07530120481925|
+|entrepreneur |1505.8709677419354|290.83870967741933|
+|admin.       |1113.830357142857 |233.86607142857142|
+|technician   |1303.998188405797 |250.06159420289856|
+|services     |1091.742372881356 |249.5491525423729 |
+|housemaid    |2406.051948051948 |312.35064935064935|
+|unemployed   |1092.0            |318.97752808988764|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 64
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1745.9385714285713|270.83142857142855|
+|retired      |2008.8969696969698|277.04242424242426|
+|unknown      |1169.52           |238.28            |
+|self-employed|1547.9457364341085|259.1782945736434 |
+|student      |1644.2539682539682|235.71428571428572|
+|blue-collar  |1026.2174556213017|270.24112426035504|
+|entrepreneur |1503.484126984127 |289.4920634920635 |
+|admin.       |1212.4911764705882|233.4205882352941 |
+|technician   |1292.4732142857142|248.0767857142857 |
+|services     |1084.5925925925926|249.55892255892255|
+|housemaid    |2350.6455696202534|307.55696202531647|
+|unemployed   |1081.611111111111 |315.8             |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 65
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1784.2464985994397|268.55322128851543|
+|retired      |2003.6347305389222|276.1497005988024 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1539.4384615384615|260.83076923076925|
+|student      |1644.2539682539682|235.71428571428572|
+|blue-collar  |1026.2673410404625|268.2023121387283 |
+|entrepreneur |1501.265625       |288.734375        |
+|admin.       |1203.736994219653 |230.27745664739885|
+|technician   |1301.2597173144877|249.0441696113074 |
+|services     |1094.2107023411372|248.36120401337791|
+|housemaid    |2350.6455696202534|307.55696202531647|
+|unemployed   |1101.8241758241759|315.0879120879121 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 66
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1810.9588477366256|267.6241426611797 |
+|retired      |1978.9882352941177|279.5705882352941 |
+|unknown      |1169.52           |238.28            |
+|self-employed|1525.1666666666667|260.5833333333333 |
+|student      |1613.8            |230.93846153846152|
+|blue-collar  |1019.2972972972973|270.21337126600287|
+|entrepreneur |1491.1705426356589|287.3720930232558 |
+|admin.       |1197.8181818181818|234.46875         |
+|technician   |1317.9684210526316|248.59473684210528|
+|services     |1093.9405940594058|249.34653465346534|
+|housemaid    |2350.6455696202534|307.55696202531647|
+|unemployed   |1165.8064516129032|312.752688172043  |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 67
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1800.6915760869565|266.6589673913044 |
+|retired      |1969.923976608187 |283.8187134502924 |
+|unknown      |1092.037037037037 |240.1851851851852 |
+|self-employed|1526.0373134328358|259.0820895522388 |
+|student      |1566.6716417910447|236.43283582089552|
+|blue-collar  |1009.2212885154062|269.95098039215685|
+|entrepreneur |1482.5            |287.5984848484849 |
+|admin.       |1184.279005524862 |237.91436464088397|
+|technician   |1322.9878260869566|248.57739130434783|
+|services     |1095.6938110749186|247.38110749185668|
+|housemaid    |2350.6455696202534|307.55696202531647|
+|unemployed   |1124.8229166666667|308.8645833333333 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 68
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1800.9304812834225|264.5427807486631 |
+|retired      |1960.3255813953488|282.9186046511628 |
+|unknown      |1092.037037037037 |240.1851851851852 |
+|self-employed|1497.3237410071943|264.53956834532374|
+|student      |1545.8823529411766|249.48529411764707|
+|blue-collar  |1027.8033240997229|269.27008310249306|
+|entrepreneur |1471.3533834586467|286.05263157894734|
+|admin.       |1192.0679347826087|236.82608695652175|
+|technician   |1318.5611015490533|249.7710843373494 |
+|services     |1140.8210862619808|247.93290734824282|
+|housemaid    |2348.5            |305.1125          |
+|unemployed   |1152.3737373737374|306.4141414141414 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 69
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1805.425559947299 |264.1277997364954 |
+|retired      |1990.3920454545455|281.65340909090907|
+|unknown      |1092.037037037037 |240.1851851851852 |
+|self-employed|1466.2797202797203|264.4755244755245 |
+|student      |1545.8823529411766|249.48529411764707|
+|blue-collar  |1028.6188524590164|268.96857923497265|
+|entrepreneur |1575.2740740740742|283.1185185185185 |
+|admin.       |1199.548128342246 |237.53475935828877|
+|technician   |1318.8641765704583|251.13412563667234|
+|services     |1129.8675078864353|247.73817034700315|
+|housemaid    |2348.5            |305.1125          |
+|unemployed   |1140.85           |306.67            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 70
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1788.812176165803 |263.169689119171  |
+|retired      |1986.6460674157304|283.73595505617976|
+|unknown      |1150.5714285714287|232.0             |
+|self-employed|1456.3125         |263.0625          |
+|student      |1545.8823529411766|249.48529411764707|
+|blue-collar  |1021.7926829268292|268.4539295392954 |
+|entrepreneur |1565.9705882352941|281.59558823529414|
+|admin.       |1186.9604221635884|237.30606860158312|
+|technician   |1299.3288814691152|250.18864774624373|
+|services     |1137.3012422360248|245.53726708074535|
+|housemaid    |2441.144578313253 |301.855421686747  |
+|unemployed   |1112.106796116505 |305.3592233009709 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 71
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1782.3533930857875|262.16005121638926|
+|retired      |2067.1546961325967|283.3204419889503 |
+|unknown      |1150.5714285714287|232.0             |
+|self-employed|1504.5510204081634|262.51020408163265|
+|student      |1545.8823529411766|249.48529411764707|
+|blue-collar  |1017.3288770053476|267.38903743315507|
+|entrepreneur |1591.0            |282.0507246376812 |
+|admin.       |1190.8307291666667|235.79166666666666|
+|technician   |1288.3628899835796|250.16256157635468|
+|services     |1121.7208588957055|247.18098159509202|
+|housemaid    |2481.1976744186045|294.1511627906977 |
+|unemployed   |1117.4326923076924|305.22115384615387|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 72
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1778.9571248423708|262.40100882723834|
+|retired      |2035.3101604278074|284.6363636363636 |
+|unknown      |1150.5714285714287|232.0             |
+|self-employed|1495.75           |261.4594594594595 |
+|student      |1505.5428571428572|251.64285714285714|
+|blue-collar  |1031.9775429326287|267.26155878467637|
+|entrepreneur |1591.0            |282.0507246376812 |
+|admin.       |1189.4458762886597|237.82474226804123|
+|technician   |1271.194533762058 |248.2427652733119 |
+|services     |1112.2857142857142|245.43768996960486|
+|housemaid    |2481.1976744186045|294.1511627906977 |
+|unemployed   |1117.4326923076924|305.22115384615387|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 73
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1764.1652173913044|262.1304347826087 |
+|retired      |2024.4840425531916|283.73936170212767|
+|unknown      |1150.5714285714287|232.0             |
+|self-employed|1482.7266666666667|262.48            |
+|student      |1568.4084507042253|250.29577464788733|
+|blue-collar  |1025.7981770833333|266.7734375       |
+|entrepreneur |1591.3            |299.2142857142857 |
+|admin.       |1195.3426395939086|237.31218274111674|
+|technician   |1263.4625199362042|247.5693779904306 |
+|services     |1116.2708333333333|253.83928571428572|
+|housemaid    |2452.67816091954  |298.11494252873564|
+|unemployed   |1128.622641509434 |303.49056603773585|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 74
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1758.799019607843 |261.0477941176471 |
+|retired      |2375.0729166666665|284.6302083333333 |
+|unknown      |1150.5714285714287|232.0             |
+|self-employed|1455.7712418300653|262.2483660130719 |
+|student      |1568.4084507042253|250.29577464788733|
+|blue-collar  |1017.8894601542416|266.3688946015424 |
+|entrepreneur |1616.7605633802816|298.15492957746477|
+|admin.       |1188.874686716792 |236.86967418546365|
+|technician   |1257.9384858044164|249.94006309148264|
+|services     |1117.214705882353 |257.6264705882353 |
+|housemaid    |2409.5842696629215|297.39325842696627|
+|unemployed   |1104.7037037037037|298.5462962962963 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 75
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1746.6147342995168|260.1533816425121 |
+|retired      |2346.1479591836733|285.39285714285717|
+|unknown      |1150.5714285714287|232.0             |
+|self-employed|1448.8506493506493|261.8961038961039 |
+|student      |1568.4084507042253|250.29577464788733|
+|blue-collar  |1021.5537294563843|266.543615676359  |
+|entrepreneur |1616.7605633802816|298.15492957746477|
+|admin.       |1186.9025         |236.525           |
+|technician   |1268.430793157076 |248.79471228615864|
+|services     |1182.4376811594202|256.831884057971  |
+|housemaid    |2340.5760869565215|296.9130434782609 |
+|unemployed   |1114.6            |305.03636363636366|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 76
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1749.6946107784431|259.4071856287425 |
+|retired      |2337.299492385787 |284.34517766497464|
+|unknown      |1122.655172413793 |247.10344827586206|
+|self-employed|1442.5897435897436|268.6474358974359 |
+|student      |1547.013888888889 |249.875           |
+|blue-collar  |1019.1633416458853|266.96758104738154|
+|entrepreneur |1606.3916083916083|296.75524475524475|
+|admin.       |1171.9101941747572|236.5606796116505 |
+|technician   |1326.0489296636085|247.62385321100916|
+|services     |1181.2312138728323|258.8612716763006 |
+|housemaid    |2315.6129032258063|294.9032258064516 |
+|unemployed   |1108.027027027027 |302.54954954954957|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 77
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1746.339243498818 |260.51063829787233|
+|retired      |2325.742424242424 |283.3787878787879 |
+|unknown      |1097.4666666666667|243.5             |
+|self-employed|1457.4177215189873|268.6012658227848 |
+|student      |1529.849315068493 |247.64383561643837|
+|blue-collar  |1036.5326757090013|266.5881627620222 |
+|entrepreneur |1595.8344827586207|295.68275862068964|
+|admin.       |1160.9856801909307|235.7398568019093 |
+|technician   |1325.5075528700906|251.5287009063444 |
+|services     |1169.1908831908831|261.05128205128204|
+|housemaid    |2318.7684210526318|291.4947368421053 |
+|unemployed   |1099.4017857142858|302.9732142857143 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 78
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1749.3232558139534|260.5755813953488 |
+|retired      |2297.0696517412935|282.03980099502485|
+|unknown      |1097.4666666666667|243.5             |
+|self-employed|1457.4177215189873|268.6012658227848 |
+|student      |1534.1351351351352|249.56756756756758|
+|blue-collar  |1036.0682926829268|265.9768292682927 |
+|entrepreneur |1618.222972972973 |296.02027027027026|
+|admin.       |1199.489411764706 |235.75058823529412|
+|technician   |1315.7380239520958|252.55988023952096|
+|services     |1168.3521126760563|262.1042253521127 |
+|housemaid    |2256.010101010101 |293.030303030303  |
+|unemployed   |1099.4017857142858|302.9732142857143 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 79
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1755.3570608495982|262.60619977037885|
+|retired      |2287.712195121951 |279.9170731707317 |
+|unknown      |1427.1818181818182|231.21212121212122|
+|self-employed|1460.6149068322982|270.9627329192547 |
+|student      |1534.1351351351352|249.56756756756758|
+|blue-collar  |1031.3920386007237|264.2279855247286 |
+|entrepreneur |1610.0333333333333|293.6933333333333 |
+|admin.       |1201.0441860465116|235.6046511627907 |
+|technician   |1325.3066666666666|251.8711111111111 |
+|services     |1151.3268698060942|262.1828254847645 |
+|housemaid    |2256.010101010101 |293.030303030303  |
+|unemployed   |1099.4017857142858|302.9732142857143 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 80
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1751.6765714285714|262.0617142857143 |
+|retired      |2463.0193236714977|279.70531400966183|
+|unknown      |1395.5882352941176|230.52941176470588|
+|self-employed|1497.0848484848484|267.53333333333336|
+|student      |1511.72           |247.50666666666666|
+|blue-collar  |1040.7592371871276|264.18831942789035|
+|entrepreneur |1589.7058823529412|291.1307189542484 |
+|admin.       |1240.9174311926606|234.64678899082568|
+|technician   |1323.2031930333817|252.71843251088535|
+|services     |1168.8434065934066|261.32142857142856|
+|housemaid    |2234.15           |292.65            |
+|unemployed   |1120.9026548672566|301.78761061946904|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 81
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1741.9762979683974|261.38487584650113|
+|retired      |2442.304761904762 |278.5285714285714 |
+|unknown      |1395.5882352941176|230.52941176470588|
+|self-employed|1497.0848484848484|267.53333333333336|
+|student      |1511.72           |247.50666666666666|
+|blue-collar  |1043.6466431095407|266.48527679623083|
+|entrepreneur |1568.6709677419356|289.36129032258066|
+|admin.       |1233.2086167800453|233.7392290249433 |
+|technician   |1312.1837606837607|251.67948717948718|
+|services     |1171.8614130434783|260.9429347826087 |
+|housemaid    |2234.15           |292.65            |
+|unemployed   |1103.1478260869565|298.5739130434783 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 82
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1728.8472686733555|260.68896321070235|
+|retired      |2420.0            |278.943661971831  |
+|unknown      |1468.2857142857142|225.31428571428572|
+|self-employed|1474.1169590643274|262.14619883040933|
+|student      |1491.9342105263158|245.6578947368421 |
+|blue-collar  |1039.979020979021 |270.1340326340326 |
+|entrepreneur |1552.1146496815286|288.61146496815286|
+|admin.       |1230.7200902934537|233.6094808126411 |
+|technician   |1306.323488045007 |252.0070323488045 |
+|services     |1169.6612903225807|259.88978494623655|
+|housemaid    |2240.5445544554455|292.55445544554453|
+|unemployed   |1100.551724137931 |298.2241379310345 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 83
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1739.3734806629834|260.5878453038674 |
+|retired      |2403.0837209302326|279.80930232558137|
+|unknown      |1452.888888888889 |219.61111111111111|
+|self-employed|1453.5057471264367|259.2758620689655 |
+|student      |1539.525641025641 |242.84615384615384|
+|blue-collar  |1032.3260619977038|271.1814006888634 |
+|entrepreneur |1546.3291139240507|289.0506329113924 |
+|admin.       |1225.6898876404493|232.79550561797754|
+|technician   |1311.421418636996 |250.41307371349097|
+|services     |1164.7552631578947|260.2289473684211 |
+|housemaid    |2227.0882352941176|293.48039215686276|
+|unemployed   |1091.948717948718 |299.8888888888889 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 84
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1743.4448087431695|259.3540983606557 |
+|retired      |2393.9305555555557|279.55555555555554|
+|unknown      |1541.1081081081081|220.59459459459458|
+|self-employed|1445.2342857142858|259.0285714285714 |
+|student      |1509.1125         |241.9125          |
+|blue-collar  |1047.5525423728814|272.5129943502825 |
+|entrepreneur |1546.3291139240507|289.0506329113924 |
+|admin.       |1217.3095768374164|232.24053452115814|
+|technician   |1305.5865384615386|251.9903846153846 |
+|services     |1154.4114583333333|264.1276041666667 |
+|housemaid    |2198.097087378641 |292.4854368932039 |
+|unemployed   |1097.3            |303.95            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 85
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1738.4043243243243|260.34810810810814|
+|retired      |2398.483870967742 |279.6221198156682 |
+|unknown      |1541.1081081081081|220.59459459459458|
+|self-employed|1437.6158192090395|262.1638418079096 |
+|student      |1490.6049382716049|249.50617283950618|
+|blue-collar  |1046.594837261504 |273.52300785634117|
+|entrepreneur |1540.1446540880504|287.76100628930817|
+|admin.       |1214.2822757111596|231.7527352297593 |
+|technician   |1304.722448979592 |252.45850340136053|
+|services     |1128.6607594936709|263.3544303797468 |
+|housemaid    |2163.4622641509436|291.0943396226415 |
+|unemployed   |1097.3            |303.95            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 86
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1750.983905579399 |260.6727467811159 |
+|retired      |2377.560538116592 |282.4932735426009 |
+|unknown      |1541.1081081081081|220.59459459459458|
+|self-employed|1437.6158192090395|262.1638418079096 |
+|student      |1574.4512195121952|252.0487804878049 |
+|blue-collar  |1038.7345132743362|274.2975663716814 |
+|entrepreneur |1649.9006211180124|285.7950310559006 |
+|admin.       |1230.9114470842333|231.04319654427647|
+|technician   |1317.0471063257066|252.4064602960969 |
+|services     |1118.3316708229427|264.14463840399003|
+|housemaid    |2146.644859813084 |288.85981308411215|
+|unemployed   |1097.3            |303.95            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 87
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1739.8023379383635|259.4410201912859 |
+|retired      |2336.90350877193  |285.06140350877195|
+|unknown      |1541.1081081081081|220.59459459459458|
+|self-employed|1431.0337078651685|261.26404494382024|
+|student      |1574.4512195121952|252.0487804878049 |
+|blue-collar  |1070.1949891067538|274.29847494553377|
+|entrepreneur |1639.3067484662577|285.71165644171776|
+|admin.       |1230.9978586723769|230.34047109207708|
+|technician   |1338.807486631016 |252.14171122994654|
+|services     |1114.5749385749386|261.35872235872233|
+|housemaid    |2119.2545454545457|286.95454545454544|
+|unemployed   |1115.9752066115702|303.41322314049586|
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 88
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1764.2256033578174|258.96117523609655|
+|retired      |2319.191304347826 |285.6565217391304 |
+|unknown      |1501.7105263157894|216.92105263157896|
+|self-employed|1417.1333333333334|262.30555555555554|
+|student      |1543.8214285714287|248.6904761904762 |
+|blue-collar  |1079.7238403451995|275.1801510248112 |
+|entrepreneur |1667.7272727272727|286.6787878787879 |
+|admin.       |1224.1486199575372|232.1464968152866 |
+|technician   |1334.7526455026455|252.50132275132276|
+|services     |1108.909756097561 |261.68536585365854|
+|housemaid    |2102.5675675675675|294.73873873873873|
+|unemployed   |1101.76           |306.08            |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 89
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1768.4473140495868|260.74070247933884|
+|retired      |2319.191304347826 |285.6565217391304 |
+|unknown      |1501.7105263157894|216.92105263157896|
+|self-employed|1424.0994475138123|261.69060773480663|
+|student      |1543.8214285714287|248.6904761904762 |
+|blue-collar  |1086.2244680851063|276.3159574468085 |
+|entrepreneur |1648.1736526946108|285.11976047904193|
+|admin.       |1222.9936842105262|232.0757894736842 |
+|technician   |1331.8143790849674|252.5267973856209 |
+|services     |1113.8329297820824|261.87651331719127|
+|housemaid    |2083.8035714285716|292.63392857142856|
+|unemployed   |1099.3070866141732|302.9685039370079 |
++-------------+------------------+------------------+
+
+-------------------------------------------
+Batch: 90
+-------------------------------------------
++-------------+------------------+------------------+
+|job          |avg_balance       |avg_duration      |
++-------------+------------------+------------------+
+|management   |1766.9287925696594|260.53663570691435|
+|retired      |2319.191304347826 |285.6565217391304 |
+|unknown      |1501.7105263157894|216.92105263157896|
+|self-employed|1392.4098360655737|264.1256830601093 |
+|student      |1543.8214285714287|248.6904761904762 |
+|blue-collar  |1085.161733615222 |278.161733615222  |
+|entrepreneur |1645.125          |285.4761904761905 |
+|admin.       |1226.73640167364  |234.6694560669456 |
+|technician   |1330.99609375     |252.17838541666666|
+|services     |1103.9568345323742|262.48681055155873|
+|housemaid    |2083.8035714285716|292.63392857142856|
+|unemployed   |1089.421875       |301.265625        |
++-------------+------------------+------------------+
+
+ERROR:root:Exception while sending command.
+Traceback (most recent call last):
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/clientserver.py", line 475, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+RuntimeError: reentrant call inside <_io.BufferedReader name=3>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/clientserver.py", line 503, in send_command
+    raise Py4JNetworkError(
+        "Error while sending or receiving", e, proto.ERROR_ON_RECEIVE)
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+ERROR:root:Exception while sending command.
+Traceback (most recent call last):
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/clientserver.py", line 475, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/ankur_bhatt/miniconda3/lib/python3.13/socket.py", line 719, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/context.py", line 292, in signal_handler
+    self.cancelAllJobs()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/context.py", line 1195, in cancelAllJobs
+    self._jsc.sc().cancelAllJobs()
+    ~~~~~~~~~~~~^^
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/java_gateway.py", line 1321, in __call__
+    return_value = get_return_value(
+        answer, self.gateway_client, self.target_id, self.name)
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/utils.py", line 111, in deco
+    return f(*a, **kw)
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/protocol.py", line 334, in get_return_value
+    raise Py4JError(
+        "An error occurred while calling {0}{1}{2}".
+        format(target_id, ".", name))
+py4j.protocol.Py4JError: An error occurred while calling o11.sc
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/clientserver.py", line 503, in send_command
+    raise Py4JNetworkError(
+        "Error while sending or receiving", e, proto.ERROR_ON_RECEIVE)
+py4j.protocol.Py4JNetworkError: Error while sending or receiving
+Traceback (most recent call last):
+  File "/home/ankur_bhatt/banking_distributed_ml/spark_streaming.py", line 54, in <module>
+    query.awaitTermination()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/streaming.py", line 101, in awaitTermination
+    return self._jsq.awaitTermination()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/java_gateway.py", line 1321, in __call__
+    return_value = get_return_value(
+        answer, self.gateway_client, self.target_id, self.name)
+  File "/opt/spark/python/lib/pyspark.zip/pyspark/sql/utils.py", line 111, in deco
+    return f(*a, **kw)
+  File "/opt/spark/python/lib/py4j-0.10.9.3-src.zip/py4j/protocol.py", line 334, in get_return_value
+    raise Py4JError(
+        "An error occurred while calling {0}{1}{2}".
+        format(target_id, ".", name))
+py4j.protocol.Py4JError: An error occurred while calling o52.awaitTermination

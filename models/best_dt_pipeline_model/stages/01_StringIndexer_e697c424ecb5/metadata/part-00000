@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.StringIndexerModel","timestamp":1769883975426,"sparkVersion":"3.2.1","uid":"StringIndexer_e697c424ecb5","paramMap":{"outputCol":"marital_idx","inputCol":"marital","handleInvalid":"keep"},"defaultParamMap":{"outputCol":"StringIndexer_e697c424ecb5__output","handleInvalid":"error","stringOrderType":"frequencyDesc"}}
